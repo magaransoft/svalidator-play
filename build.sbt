@@ -59,7 +59,7 @@ Test / parallelExecution := false
 
 libraryDependencies ++= Seq(
   "org.playframework" %% "play"       % playVersion % Provided,
-  "com.magaran"       %% "svalidator" % version.value
+  "com.magaran"       %% "svalidator" % "0.1.0"
 )
 
 pomIncludeRepository := { _ => false }
